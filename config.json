@@ -1,0 +1,442 @@
+{
+  "auth_token": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vYXBpdjIuc2hpcHJvY2tldC5jby92MS9hdXRoL2xvZ2luIiwiaWF0IjoxNzc0NjY1OTU2LCJleHAiOjE3NzU1Mjk5NTYsIm5iZiI6MTc3NDY2NTk1NiwianRpIjoiRDZGUFJIYmZJakUwMW1vYiIsInN1YiI6MjUyMDgsInBydiI6IjA1YmI2NjBmNjdjYWM3NDVmN2IzZGExZWVmMTk3MTk1YTIxMWU2ZDkiLCJjaWQiOjI1MTQ5fQ.oC8bxyeLLmOAOmZ396GgonNMXYDHIgMJJl6j-s_E1lA",
+  "email": "",
+  "password": "",
+  "request_timeout": 30,
+  "api": {
+    "base_url": "https://apiv2.shiprocket.co",
+    "serviceability_url": "https://serviceability.shiprocket.in",
+    "create_order": "/v1/orders/create/adhoc",
+    "assign_awb": "/v1/courier/assign/awb",
+    "serviceability": "/courier/serviceability",
+    "pickup_locations": "/v1/settings/company/pickup"
+  },
+  "headers": {
+    "accept": "application/json",
+    "content-type": "application/json",
+    "no-auth": "True",
+    "origin": "https://app.shiprocket.in",
+    "referer": "https://app.shiprocket.in/",
+    "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+  },
+  "order_defaults": {
+    "channel_id": 8764354,
+    "product_id": 3112735,
+    "product_name": "FT Sweatshirt-Extra Large",
+    "sku": "ShipRocket-99",
+    "selling_price": 750,
+    "device_id": "f5f2f1e00d1cabc89777614c55e16592"
+  },
+  "courier_variants": [
+    {
+      "courier_id": 643,
+      "name": "Delhivery MSP Brand",
+      "min_weight": 0.55,
+      "pincode": 121011,
+      "payment_mode": "COD",
+      "pickup_location_name": "work-58"
+    },
+    {
+      "courier_id": 678,
+      "name": "Blue Dart Brand Air",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 405,
+      "name": "Blue Dart MSP",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 402,
+      "name": "Xpressbees MSP",
+      "min_weight": 0.55,
+      "pincode": 110004,
+      "payment_mode": "COD",
+      "pickup_location_name": ""
+    },
+    {
+      "courier_id": 604,
+      "name": "BlueDart Surface 2KG",
+      "min_weight": 2.05,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 724,
+      "name": "Xpressbees DS 250",
+      "min_weight": 0.30,
+      "pincode": 110004,
+      "payment_mode": "COD",
+      "pickup_location_name": ""
+    },
+    {
+      "courier_id": 603,
+      "name": "BlueDart Surface 2Kg_Spl",
+      "min_weight": 2.05,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 759,
+      "name": "Delhivery DS 1kg",
+      "min_weight": 1.05,
+      "pincode": 110001,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 425,
+      "name": "Delhivery BFSI 250gm",
+      "min_weight": 0.30,
+      "pincode": 312619,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "",
+      "is_document": true
+    },
+    {
+      "courier_id": 763,
+      "name": "Delhivery MSP Air Brands",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 756,
+      "name": "Ekart Surface 1Kg",
+      "min_weight": 1.05,
+      "pincode": 110001,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 764,
+      "name": "Shadowfax DS 1kg",
+      "min_weight": 1.05,
+      "pincode": 100000,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": ""
+    },
+    {
+      "courier_id": 695,
+      "name": "Blue Dart RJ",
+      "min_weight": 2.05,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 824,
+      "name": "Delhivery MSP Surface Spl",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 645,
+      "name": "Ekart Zomato_4Kg",
+      "min_weight": 4.05,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 614,
+      "name": "Shadowfax Surface 2Kg",
+      "min_weight": 2.05,
+      "pincode": 110002,
+      "payment_mode": "COD",
+      "pickup_location_name": ""
+    },
+    {
+      "courier_id": 669,
+      "name": "Delhivery MSP Air Spl",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 755,
+      "name": "Shadowfax DS 500",
+      "min_weight": 0.55,
+      "pincode": 100000,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": ""
+    },
+    {
+      "courier_id": 607,
+      "name": "Delhivery Spl RWA",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 728,
+      "name": "Ekart Brand 1Kg",
+      "min_weight": 1.05,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 761,
+      "name": "Shiprocket 250gm_ZOP",
+      "min_weight": 0.30,
+      "pincode": 100003,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": ""
+    },
+    {
+      "courier_id": 829,
+      "name": "BlueDart Surface 5KG",
+      "min_weight": 10,
+      "pincode": 110001,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 809,
+      "name": "Ekart Levis Air",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 804,
+      "name": "Bluedart_Document",
+      "min_weight": 0.053,
+      "pincode": 122008,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "",
+      "is_document": true
+    },
+    {
+      "courier_id": 765,
+      "name": "Shadowfax Heavy 5Kg",
+      "min_weight": 5.05,
+      "pincode": 110002,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": ""
+    },
+    {
+      "courier_id": 514,
+      "name": "Blue Dart Surface 2Kg",
+      "min_weight": 2.05,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 785,
+      "name": "Ekart DS 500gm",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 651,
+      "name": "Shiprocket Delhivery Air",
+      "min_weight": 0.55,
+      "pincode": 100003,
+      "payment_mode": "COD",
+      "pickup_location_name": ""
+    },
+    {
+      "courier_id": 15031,
+      "name": "Xpressbees YMI GS",
+      "min_weight": 0.30,
+      "pincode": 110001,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 636,
+      "name": "Delhivery Surface 2 Kgs_MSP",
+      "min_weight": 2.05,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 766,
+      "name": "Shadowfax Heavy 10Kg",
+      "min_weight": 10.05,
+      "pincode": 110002,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": ""
+    },
+    {
+      "courier_id": 837,
+      "name": "Delhivery Surface 2Kgs New",
+      "min_weight": 2.05,
+      "pincode": 110001,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 452,
+      "name": "Delhivery Surface Advantage",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 671,
+      "name": "Xpressbees Surface Non OTP",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 647,
+      "name": "Shiprocket Bluedart Surface 0.5 Kg",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 656,
+      "name": "Shiprocket Bluedart Surface 2Kg",
+      "min_weight": 2.05,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 655,
+      "name": "Shiprocket Ekart Logistics Surface",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 854,
+      "name": "Shiprocket Xpressbees Surface",
+      "min_weight": 0.55,
+      "pincode": 110000,
+      "payment_mode": "COD",
+      "pickup_location_name": ""
+    },
+    {
+      "courier_id": 635,
+      "name": "BlueDart Surface 2KG_MSP",
+      "min_weight": 2.05,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 853,
+      "name": "Shiprocket Xpressbees Air 0.5 Kg",
+      "min_weight": 0.55,
+      "pincode": 110000,
+      "payment_mode": "COD",
+      "pickup_location_name": ""
+    },
+    {
+      "courier_id": 789,
+      "name": "Shadowfax Instant Express",
+      "min_weight": 0.55,
+      "pincode": 122008,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": ""
+    },
+    {
+      "courier_id": 662,
+      "name": "DTDC Air Spl",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 418,
+      "name": "DTDC MSP",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 646,
+      "name": "Shiprocket Bluedart Air 0.5 Kg",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 451,
+      "name": "Delhivery Air Advantage",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "COD",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 727,
+      "name": "Delhivery Brand 1Kg",
+      "min_weight": 1.05,
+      "pincode": 100003,
+      "payment_mode": "COD",
+      "pickup_location_name": ""
+    },
+    {
+      "courier_id": 193,
+      "name": "DTDC Brands Excl Surface",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 670,
+      "name": "Xpressbees 250gm Non OTP",
+      "min_weight": 0.30,
+      "pincode": 110004,
+      "payment_mode": "COD",
+      "pickup_location_name": ""
+    },
+    {
+      "courier_id": 754,
+      "name": "Ekart Brand OBD",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "rml"
+    },
+    {
+      "courier_id": 803,
+      "name": "Delhivery Flat 500gm",
+      "min_weight": 0.55,
+      "pincode": 100003,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": ""
+    },
+    {
+      "courier_id": 15024,
+      "name": "Delhivery Brands Stock",
+      "min_weight": 0.55,
+      "pincode": 110001,
+      "payment_mode": "Prepaid",
+      "pickup_location_name": "rml"
+    }
+  ]
+}
